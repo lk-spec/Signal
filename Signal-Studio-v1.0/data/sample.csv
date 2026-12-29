@@ -1,0 +1,73 @@
+text,source
+Our team noticed: onboarding — setup wizard is confusing.,support
+During the trial: onboarding — setup wizard is confusing.,review
+In daily use: onboarding — setup wizard is confusing.,interview
+Our team noticed: onboarding — account verification failed.,support
+During the trial: onboarding — account verification failed.,review
+In daily use: onboarding — account verification failed.,interview
+Our team noticed: onboarding — initial configuration takes too long.,support
+During the trial: onboarding — initial configuration takes too long.,review
+In daily use: onboarding — initial configuration takes too long.,interview
+Our team noticed: onboarding — tutorial is missing.,support
+During the trial: onboarding — tutorial is missing.,review
+In daily use: onboarding — tutorial is missing.,interview
+Our team noticed: search — search results are irrelevant.,support
+During the trial: search — search results are irrelevant.,review
+In daily use: search — search results are irrelevant.,interview
+Our team noticed: search — search is slow.,support
+During the trial: search — search is slow.,review
+In daily use: search — search is slow.,interview
+Our team noticed: search — filters are broken.,support
+During the trial: search — filters are broken.,review
+In daily use: search — filters are broken.,interview
+Our team noticed: search — search cannot find exact matches.,support
+During the trial: search — search cannot find exact matches.,review
+In daily use: search — search cannot find exact matches.,interview
+Our team noticed: billing — invoice export failed.,support
+During the trial: billing — invoice export failed.,review
+In daily use: billing — invoice export failed.,interview
+Our team noticed: billing — payment error at checkout.,support
+During the trial: billing — payment error at checkout.,review
+In daily use: billing — payment error at checkout.,interview
+Our team noticed: billing — billing history is confusing.,support
+During the trial: billing — billing history is confusing.,review
+In daily use: billing — billing history is confusing.,interview
+Our team noticed: billing — subscription cancellation is difficult.,support
+During the trial: billing — subscription cancellation is difficult.,review
+In daily use: billing — subscription cancellation is difficult.,interview
+Our team noticed: integrations — Slack integration is missing.,support
+During the trial: integrations — Slack integration is missing.,review
+In daily use: integrations — Slack integration is missing.,interview
+Our team noticed: integrations — Jira sync failed.,support
+During the trial: integrations — Jira sync failed.,review
+In daily use: integrations — Jira sync failed.,interview
+Our team noticed: integrations — webhook configuration is difficult.,support
+During the trial: integrations — webhook configuration is difficult.,review
+In daily use: integrations — webhook configuration is difficult.,interview
+Our team noticed: integrations — API documentation is confusing.,support
+During the trial: integrations — API documentation is confusing.,review
+In daily use: integrations — API documentation is confusing.,interview
+Our team noticed: performance — dashboard is slow.,support
+During the trial: performance — dashboard is slow.,review
+In daily use: performance — dashboard is slow.,interview
+Our team noticed: performance — mobile app crashes.,support
+During the trial: performance — mobile app crashes.,review
+In daily use: performance — mobile app crashes.,interview
+Our team noticed: performance — report loading is slow.,support
+During the trial: performance — report loading is slow.,review
+In daily use: performance — report loading is slow.,interview
+Our team noticed: performance — export failed.,support
+During the trial: performance — export failed.,review
+In daily use: performance — export failed.,interview
+Our team noticed: reporting — report filters are missing.,support
+During the trial: reporting — report filters are missing.,review
+In daily use: reporting — report filters are missing.,interview
+Our team noticed: reporting — dashboard charts are confusing.,support
+During the trial: reporting — dashboard charts are confusing.,review
+In daily use: reporting — dashboard charts are confusing.,interview
+Our team noticed: reporting — scheduled reports are missing.,support
+During the trial: reporting — scheduled reports are missing.,review
+In daily use: reporting — scheduled reports are missing.,interview
+Our team noticed: reporting — CSV export is broken.,support
+During the trial: reporting — CSV export is broken.,review
+In daily use: reporting — CSV export is broken.,interview
