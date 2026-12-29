@@ -1,0 +1,22 @@
+services:
+  signal:
+    environment:
+      DATABASE_URL: postgresql://signal:${SIGNAL_PG_PASSWORD:?Set a URL-safe password}@db:5432/signal
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: signal
+      POSTGRES_DB: signal
+      POSTGRES_PASSWORD: ${SIGNAL_PG_PASSWORD:?Set a URL-safe password}
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U signal"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+volumes:
+  pg-data:

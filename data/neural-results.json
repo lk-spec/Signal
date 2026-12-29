@@ -1,0 +1,670 @@
+[
+  {
+    "mode": "keyword",
+    "recall": 0.6944444444444444,
+    "top": 0.7222222222222222,
+    "abstain": 1,
+    "ms": 4.3104545454545455,
+    "cases": [
+      {
+        "q": "Why are receipts unavailable?",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [],
+        "ms": 6.26
+      },
+      {
+        "q": "invoice export",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [
+          1,
+          2,
+          10
+        ],
+        "ms": 4.62
+      },
+      {
+        "q": "Why does the mobile app crash?",
+        "expected": [
+          3,
+          11
+        ],
+        "got": [
+          3,
+          11
+        ],
+        "ms": 4.56
+      },
+      {
+        "q": "sluggish dashboard",
+        "expected": [
+          4,
+          15
+        ],
+        "got": [
+          4
+        ],
+        "ms": 4.25
+      },
+      {
+        "q": "archived projects in search",
+        "expected": [
+          5
+        ],
+        "got": [
+          5,
+          12
+        ],
+        "ms": 3.97
+      },
+      {
+        "q": "payment at checkout",
+        "expected": [
+          6
+        ],
+        "got": [
+          6
+        ],
+        "ms": 3.97
+      },
+      {
+        "q": "end my membership",
+        "expected": [
+          7
+        ],
+        "got": [],
+        "ms": 4.45
+      },
+      {
+        "q": "missing email alerts",
+        "expected": [
+          8
+        ],
+        "got": [
+          8
+        ],
+        "ms": 4.87
+      },
+      {
+        "q": "authentication code",
+        "expected": [
+          9
+        ],
+        "got": [
+          9
+        ],
+        "ms": 4.96
+      },
+      {
+        "q": "spreadsheet for accounting",
+        "expected": [
+          10
+        ],
+        "got": [
+          10
+        ],
+        "ms": 4.44
+      },
+      {
+        "q": "search filters",
+        "expected": [
+          12
+        ],
+        "got": [
+          12,
+          5
+        ],
+        "ms": 4.14
+      },
+      {
+        "q": "password recovery",
+        "expected": [
+          13
+        ],
+        "got": [
+          13
+        ],
+        "ms": 3.83
+      },
+      {
+        "q": "reimbursement",
+        "expected": [
+          14
+        ],
+        "got": [],
+        "ms": 3.97
+      },
+      {
+        "q": "recurring reports",
+        "expected": [
+          16
+        ],
+        "got": [
+          16
+        ],
+        "ms": 3.72
+      },
+      {
+        "q": "Jira synchronization",
+        "expected": [
+          17
+        ],
+        "got": [
+          17
+        ],
+        "ms": 4.91
+      },
+      {
+        "q": "onboarding problems",
+        "expected": [
+          18
+        ],
+        "got": [],
+        "ms": 3.89
+      },
+      {
+        "q": "night mode",
+        "expected": [
+          19
+        ],
+        "got": [],
+        "ms": 3.56
+      },
+      {
+        "q": "high price",
+        "expected": [
+          20
+        ],
+        "got": [
+          20
+        ],
+        "ms": 3.54
+      },
+      {
+        "q": "Where are my shipping parcels?",
+        "expected": [],
+        "got": [],
+        "ms": 4.15
+      },
+      {
+        "q": "Do you support cryptocurrency?",
+        "expected": [],
+        "got": [],
+        "ms": 4.83
+      },
+      {
+        "q": "Restaurant hours",
+        "expected": [],
+        "got": [],
+        "ms": 3.85
+      },
+      {
+        "q": "Are there student discounts?",
+        "expected": [],
+        "got": [],
+        "ms": 4.09
+      }
+    ]
+  },
+  {
+    "mode": "neural",
+    "recall": 1.0,
+    "top": 0.9444444444444444,
+    "abstain": 1,
+    "ms": 3.955909090909091,
+    "cases": [
+      {
+        "q": "Why are receipts unavailable?",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [
+          8,
+          2,
+          1
+        ],
+        "ms": 4.37
+      },
+      {
+        "q": "invoice export",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [
+          1,
+          2,
+          10
+        ],
+        "ms": 4.08
+      },
+      {
+        "q": "Why does the mobile app crash?",
+        "expected": [
+          3,
+          11
+        ],
+        "got": [
+          3,
+          11
+        ],
+        "ms": 4.73
+      },
+      {
+        "q": "sluggish dashboard",
+        "expected": [
+          4,
+          15
+        ],
+        "got": [
+          4,
+          15
+        ],
+        "ms": 3.94
+      },
+      {
+        "q": "archived projects in search",
+        "expected": [
+          5
+        ],
+        "got": [
+          5,
+          12
+        ],
+        "ms": 3.93
+      },
+      {
+        "q": "payment at checkout",
+        "expected": [
+          6
+        ],
+        "got": [
+          6
+        ],
+        "ms": 4.1
+      },
+      {
+        "q": "end my membership",
+        "expected": [
+          7
+        ],
+        "got": [
+          7
+        ],
+        "ms": 3.87
+      },
+      {
+        "q": "missing email alerts",
+        "expected": [
+          8
+        ],
+        "got": [
+          8
+        ],
+        "ms": 3.9
+      },
+      {
+        "q": "authentication code",
+        "expected": [
+          9
+        ],
+        "got": [
+          9,
+          13
+        ],
+        "ms": 3.59
+      },
+      {
+        "q": "spreadsheet for accounting",
+        "expected": [
+          10
+        ],
+        "got": [
+          10
+        ],
+        "ms": 4.29
+      },
+      {
+        "q": "search filters",
+        "expected": [
+          12
+        ],
+        "got": [
+          12,
+          5
+        ],
+        "ms": 3.74
+      },
+      {
+        "q": "password recovery",
+        "expected": [
+          13
+        ],
+        "got": [
+          13,
+          9
+        ],
+        "ms": 3.67
+      },
+      {
+        "q": "reimbursement",
+        "expected": [
+          14
+        ],
+        "got": [
+          14,
+          6
+        ],
+        "ms": 3.6
+      },
+      {
+        "q": "recurring reports",
+        "expected": [
+          16
+        ],
+        "got": [
+          16
+        ],
+        "ms": 4.43
+      },
+      {
+        "q": "Jira synchronization",
+        "expected": [
+          17
+        ],
+        "got": [
+          17
+        ],
+        "ms": 5.15
+      },
+      {
+        "q": "onboarding problems",
+        "expected": [
+          18
+        ],
+        "got": [
+          18
+        ],
+        "ms": 4.07
+      },
+      {
+        "q": "night mode",
+        "expected": [
+          19
+        ],
+        "got": [
+          19
+        ],
+        "ms": 2.93
+      },
+      {
+        "q": "high price",
+        "expected": [
+          20
+        ],
+        "got": [
+          20
+        ],
+        "ms": 3.25
+      },
+      {
+        "q": "Where are my shipping parcels?",
+        "expected": [],
+        "got": [],
+        "ms": 4.21
+      },
+      {
+        "q": "Do you support cryptocurrency?",
+        "expected": [],
+        "got": [],
+        "ms": 4.54
+      },
+      {
+        "q": "Restaurant hours",
+        "expected": [],
+        "got": [],
+        "ms": 3.17
+      },
+      {
+        "q": "Are there student discounts?",
+        "expected": [],
+        "got": [],
+        "ms": 3.47
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "recall": 0.9722222222222222,
+    "top": 0.9444444444444444,
+    "abstain": 1,
+    "ms": 4.985909090909091,
+    "cases": [
+      {
+        "q": "Why are receipts unavailable?",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [
+          8,
+          2,
+          6
+        ],
+        "ms": 3.84
+      },
+      {
+        "q": "invoice export",
+        "expected": [
+          1,
+          2
+        ],
+        "got": [
+          1,
+          2,
+          10
+        ],
+        "ms": 4.48
+      },
+      {
+        "q": "Why does the mobile app crash?",
+        "expected": [
+          3,
+          11
+        ],
+        "got": [
+          3,
+          11
+        ],
+        "ms": 3.98
+      },
+      {
+        "q": "sluggish dashboard",
+        "expected": [
+          4,
+          15
+        ],
+        "got": [
+          4,
+          15
+        ],
+        "ms": 3.07
+      },
+      {
+        "q": "archived projects in search",
+        "expected": [
+          5
+        ],
+        "got": [
+          5,
+          12
+        ],
+        "ms": 3.41
+      },
+      {
+        "q": "payment at checkout",
+        "expected": [
+          6
+        ],
+        "got": [
+          6
+        ],
+        "ms": 3.39
+      },
+      {
+        "q": "end my membership",
+        "expected": [
+          7
+        ],
+        "got": [
+          7
+        ],
+        "ms": 3.38
+      },
+      {
+        "q": "missing email alerts",
+        "expected": [
+          8
+        ],
+        "got": [
+          8
+        ],
+        "ms": 3.4
+      },
+      {
+        "q": "authentication code",
+        "expected": [
+          9
+        ],
+        "got": [
+          9,
+          13
+        ],
+        "ms": 2.98
+      },
+      {
+        "q": "spreadsheet for accounting",
+        "expected": [
+          10
+        ],
+        "got": [
+          10
+        ],
+        "ms": 3.38
+      },
+      {
+        "q": "search filters",
+        "expected": [
+          12
+        ],
+        "got": [
+          12,
+          5
+        ],
+        "ms": 3.08
+      },
+      {
+        "q": "password recovery",
+        "expected": [
+          13
+        ],
+        "got": [
+          13,
+          9
+        ],
+        "ms": 3.34
+      },
+      {
+        "q": "reimbursement",
+        "expected": [
+          14
+        ],
+        "got": [
+          14,
+          6
+        ],
+        "ms": 3.51
+      },
+      {
+        "q": "recurring reports",
+        "expected": [
+          16
+        ],
+        "got": [
+          16
+        ],
+        "ms": 3.87
+      },
+      {
+        "q": "Jira synchronization",
+        "expected": [
+          17
+        ],
+        "got": [
+          17
+        ],
+        "ms": 4.46
+      },
+      {
+        "q": "onboarding problems",
+        "expected": [
+          18
+        ],
+        "got": [
+          18
+        ],
+        "ms": 4.33
+      },
+      {
+        "q": "night mode",
+        "expected": [
+          19
+        ],
+        "got": [
+          19
+        ],
+        "ms": 3.82
+      },
+      {
+        "q": "high price",
+        "expected": [
+          20
+        ],
+        "got": [
+          20
+        ],
+        "ms": 3.82
+      },
+      {
+        "q": "Where are my shipping parcels?",
+        "expected": [],
+        "got": [],
+        "ms": 23.3
+      },
+      {
+        "q": "Do you support cryptocurrency?",
+        "expected": [],
+        "got": [],
+        "ms": 9.43
+      },
+      {
+        "q": "Restaurant hours",
+        "expected": [],
+        "got": [],
+        "ms": 7.42
+      },
+      {
+        "q": "Are there student discounts?",
+        "expected": [],
+        "got": [],
+        "ms": 4.0
+      }
+    ]
+  }
+]
